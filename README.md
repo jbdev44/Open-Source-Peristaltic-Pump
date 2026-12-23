@@ -23,6 +23,7 @@ test sketches and a KiCad board.
 | `tests/test_broches_lcd/` | Met une broche du LCD à 5 V à la fois, pour vérifier les fils au multimètre |
 | `tests/test_encodeur/` | Affiche l'état brut de l'encodeur dans le moniteur série (115200 bauds) |
 | `hardware/kicad/` | Schéma et PCB KiCad 9 (carte A4988 + connecteurs) |
+| `stl/` | Emplacement des pièces à imprimer en 3D (dossier vide) : [télécharger les STL sur Thingiverse](https://www.thingiverse.com/thing:2619479) |
 | `Peristaltic_Pump_Software_v1.0*.ino` | Firmware original iGEM Aachen, conservé pour référence |
 
 ### Matériel
@@ -160,6 +161,7 @@ ils sont câblés directement sur l'Arduino.
 | `tests/test_broches_lcd/` | Drives one LCD pin at a time to 5 V, to check the wires with a multimeter |
 | `tests/test_encodeur/` | Prints raw encoder states on the serial monitor (115200 baud) |
 | `hardware/kicad/` | KiCad 9 schematic and PCB (A4988 carrier + connectors) |
+| `stl/` | Location for the 3D-printed parts (empty folder): [download the STL files from Thingiverse](https://www.thingiverse.com/thing:2619479) |
 | `Peristaltic_Pump_Software_v1.0*.ino` | Original iGEM Aachen firmware, kept for reference |
 
 ### Hardware
